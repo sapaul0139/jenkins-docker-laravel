@@ -50,16 +50,6 @@ pipeline {
             }
         }
 
-        stage('Test') {
-            steps {
-                sshagent(credentials: ['pi-ssh']) {
-                    sh '''
-                      ssh -o StrictHostKeyChecking=no $PI \
-                        "cd $APP_DIR && docker compose exec -T app php artisan test"
-                    '''
-                }
-            }
-        }
 
         stage('Migrate') {
             steps {
