@@ -1,0 +1,24 @@
+[90m= [39m[34;4mIlluminate\Support\Collection[39;24m {#7754
+    [34mall[39m: [
+      {#7778
+        +"[1mid[22m": [35m1[39m,
+        +"[1mname[22m": [32m"[39m[32mSachu[39m[32m"[39m,
+        +"[1memail[22m": [32m"[39m[32msachu@example.com[39m[32m"[39m,
+        +"[1memail_verified_at[22m": [36mnull[39m,
+        +"[1mpassword[22m": [32m"[39m\$[32m2y[39m\$[32m12[39m\$[32m2mXX.U8J37RRmqOh29j.PORdN1DBCbAPAD.RneiXEo2zfD2w4lK5O[39m[32m"[39m,
+        +"[1mremember_token[22m": [36mnull[39m,
+        +"[1mcreated_at[22m": [32m"[39m[32m2026-12-04 13:03:06[39m[32m"[39m,
+        +"[1mupdated_at[22m": [32m"[39m[32m2026-12-04 13:03:06[39m[32m"[39m,
+      },
+      {#7780
+        +"[1mid[22m": [35m2[39m,
+        +"[1mname[22m": [32m"[39m[32mSachu Paul Thomas[39m[32m"[39m,
+        +"[1memail[22m": [32m"[39m[32msachupaul2000@gmail.com[39m[32m"[39m,
+        +"[1memail_verified_at[22m": [36mnull[39m,
+        +"[1mpassword[22m": [32m"[39m\$[32m2y[39m\$[32m12[39m\$[32mfq4QSPAiVhRG5wZ4U6HixuT6Yuvh4WqlDQRbNMFMRMo3ovc2n/eK6[39m[32m"[39m,
+        +"[1mremember_token[22m": [36mnull[39m,
+        +"[1mcreated_at[22m": [32m"[39m[32m2026-12-04 13:03:56[39m[32m"[39m,
+        +"[1mupdated_at[22m": [32m"[39m[32m2026-12-04 13:03:56[39m[32m"[39m,
+      },
+    ],
+  }
